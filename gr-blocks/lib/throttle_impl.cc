@@ -182,3 +182,11 @@ void throttle_impl::setup_rpc()
 
 } /* namespace blocks */
 } /* namespace gr */
+
+struct tidy_test_base {
+    virtual ~tidy_test_base() = default;
+    virtual void f() {}
+};
+struct tidy_test_derived : tidy_test_base {
+    void f() {}
+};
